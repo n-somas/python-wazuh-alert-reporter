@@ -8,6 +8,7 @@ Das Skript verbindet sich mit der **Wazuh API**, liest die registrierten Wazuh A
 
 Das Projekt baut auf meinem lokalen **Wazuh SIEM Lab** auf. Ziel war es, erste praktische Erfahrungen mit Python, API-Zugriffen, JSON-Daten und einfacher Security-Monitoring-Automatisierung zu sammeln.
 
+Das Projekt ist für lokale Laborumgebungen und zu Lernzwecken gedacht.
 ---
 
 ## Ziel des Projekts
