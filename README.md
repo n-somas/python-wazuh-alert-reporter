@@ -2,7 +2,7 @@
 
 ## Projektbeschreibung
 
-Dieses Projekt ist ein kleines Python-Lernprojekt im Bereich Cybersecurity.
+Dieses Projekt ist ein Python-Lernprojekt zur Auswertung von Wazuh Security Alerts.
 
 Das Skript verbindet sich mit der **Wazuh API**, liest die registrierten Wazuh Agents aus und erstellt daraus einen einfachen **Markdown-Report**.
 
